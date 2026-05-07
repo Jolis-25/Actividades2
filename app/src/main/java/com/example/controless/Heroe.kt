@@ -16,20 +16,20 @@ class Heroe(val nombre: String, val nivel: Int) : Parcelable {
 
 
 
-    /*{
-        dest.writeString(nombre)
-        dest.writeInt(nivel)
-    }
-
-    companion object CREATOR : Parcelable.Creator<Heroe> {
-        override fun createFromParcel(parcel: Parcel): Heroe = Heroe(
-            nombre = parcel.readString() ?: "",
-            nivel = parcel.readInt()
-        )
-
-        override fun newArray(size: Int): Array<Heroe?> = arrayOfNulls(size)
-
-    }
+/*{
+    dest.writeString(nombre)
+    dest.writeInt(nivel)
 }
-        */
+
+companion object CREATOR : Parcelable.Creator<Heroe> {
+    override fun createFromParcel(parcel: Parcel): Heroe = Heroe(
+        nombre = parcel.readString() ?: "",
+        nivel = parcel.readInt()
+    )
+
+    override fun newArray(size: Int): Array<Heroe?> = arrayOfNulls(size)
+
+}
+}
+    */
 

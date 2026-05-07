@@ -24,5 +24,4 @@ class SecondaryActivity : AppCompatActivity() {
         binding.tvName.text = miHeroe?.nombre
         binding.tvName.text = bundle?.getString("USER_NAME")
     }
-
 }
