@@ -30,6 +30,7 @@ companion object CREATOR : Parcelable.Creator<Heroe> {
     override fun newArray(size: Int): Array<Heroe?> = arrayOfNulls(size)
 
 }
-}
-*/
+}*/
+
+
 
