@@ -31,5 +31,5 @@ companion object CREATOR : Parcelable.Creator<Heroe> {
 
 }
 }
-    */
+*/
 
